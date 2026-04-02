@@ -1,0 +1,2 @@
+selected=red
+unlocked=default,red,neon
